@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>YouTube Analytics</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="header">
+
+    <img id="pfp" class="pfp">
+
+    <h1 id="channelName">
+      NotDavidPlayz Analytics
+    </h1>
+
+    <button onclick="loadData()" class="btn">
+      Generate Analytics
+    </button>
+
+    <div class="stats">
+
+      <div class="card">
+        <h2>Subscribers</h2>
+        <div id="subs" class="big">-</div>
+      </div>
+
+      <div class="card">
+        <h2>Total Views</h2>
+        <div id="views" class="big">-</div>
+      </div>
+
+      <div class="card">
+        <h2>Total Videos</h2>
+        <div id="videosCount" class="big">-</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="videos" class="videos"></div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
